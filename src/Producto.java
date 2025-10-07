@@ -1,0 +1,1 @@
+public record Producto(int referencia, double precio) {}
